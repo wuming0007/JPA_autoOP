@@ -1,0 +1,11 @@
+{
+  "name": "JPA autoOP",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "jupyterlab",
+      "command": "source .venv/bin/activate && jupyter lab --no-browser --ip=0.0.0.0 --port=8888 --ServerApp.token='' --ServerApp.password='' --ServerApp.allow_origin='*'"
+    }
+  ],
+  "ports": [8888]
+}

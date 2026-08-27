@@ -88,6 +88,10 @@ Desktop.ini
 test_data/
 results/
 
+# verify_env.py generated outputs
+artifacts/
+*.png
+
 # IDE
 .vscode/
 .idea/
